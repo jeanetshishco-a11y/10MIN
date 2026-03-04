@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>diezminutos | Sports Analysis</title>
+  <meta name="description" content="Análisis en vivo, datos y predicciones de fútbol, básquet y tenis." />
+  <style>
+    :root{
+      --bg:#0b0f14; --card:#121a24; --muted:#9fb0c2; --text:#e9f1fb;
+      --accent:#35ff8a; --accent2:#4ad6ff; --line:#1f2a38;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+      background: radial-gradient(1200px 800px at 20% 10%, rgba(53,255,138,.18), transparent 55%),
+                  radial-gradient(1000px 700px at 90% 30%, rgba(74,214,255,.14), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:980px; margin:0 auto; padding:28px 18px 60px;}
+    header{
+      display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;
+      padding:14px 0 22px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.4px;
+    }
+    .logo{
+      width:38px;height:38px;border-radius:12px;
+      background: linear-gradient(135deg, rgba(53,255,138,.95), rgba(74,214,255,.95));
+      box-shadow: 0 12px 30px rgba(53,255,138,.18);
+    }
+    nav{display:flex; gap:14px; flex-wrap:wrap}
+    nav a{color:var(--muted); font-weight:600}
+    nav a:hover{color:var(--text)}
+    .hero{
+      border:1px solid var(--line);
+      background: linear-gradient(180deg, rgba(18,26,36,.9), rgba(18,26,36,.55));
+      border-radius:22px; padding:26px; position:relative; overflow:hidden;
+    }
+    .pill{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:7px 12px; border-radius:999px; border:1px solid var(--line);
+      background: rgba(11,15,20,.35); color:var(--muted); font-weight:650; font-size:13px;
+    }
+    .dot{width:9px;height:9px;border-radius:999px;background:var(--accent); box-shadow:0 0 18px rgba(53,255,138,.8)}
+    h1{margin:14px 0 10px; font-size:38px; line-height:1.08}
+    p{margin:0; color:var(--muted); font-size:16px; line-height:1.5}
+    .ctaRow{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+    .btn{
+      padding:12px 15px; border-radius:14px; border:1px solid var(--line);
+      background: rgba(11,15,20,.35); font-weight:750;
+    }
+    .btnPrimary{
+      background: linear-gradient(135deg, rgba(53,255,138,.95), rgba(74,214,255,.95));
+      color:#04110a; border:none;
+    }
+    .grid{
+      display:grid; grid-template-columns:repeat(12, 1fr); gap:14px; margin-top:16px;
+    }
+    .card{
+      grid-column: span 6;
+      border:1px solid var(--line);
+      background: rgba(18,26,36,.65);
+      border-radius:18px; padding:16px;
+    }
+    .card h3{margin:0 0 6px; font-size:16px}
+    .small{color:var(--muted); font-size:13px; line-height:1.45}
+    .tag{
+      display:inline-flex; margin-top:10px; padding:6px 10px; border-radius:999px;
+      border:1px dashed rgba(159,176,194,.35); color:var(--muted); font-size:12px;
+    }
+    .sectionTitle{margin:22px 0 10px; font-size:18px}
+    .list{
+      border:1px solid var(--line); border-radius:18px; overflow:hidden;
+      background: rgba(18,26,36,.55);
+    }
+    .row{
+      display:flex; justify-content:space-between; gap:12px;
+      padding:14px 14px; border-top:1px solid rgba(31,42,56,.6);
+      align-items:center; flex-wrap:wrap;
+    }
+    .row:first-child{border-top:none}
+    .badge{
+      padding:6px 10px; border-radius:999px; font-size:12px; font-weight:750;
+      background: rgba(53,255,138,.14); color:var(--accent);
+      border:1px solid rgba(53,255,138,.25);
+    }
+    .footer{
+      margin-top:26px; color:var(--muted); font-size:13px; line-height:1.5;
+    }
+    @media (max-width:780px){
+      h1{font-size:32px}
+      .card{grid-column: span 12}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>diezminutos <span style="color:var(--muted);font-weight:700">| Sports Analysis</span></div>
+      </div>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#analisis">Análisis</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="pill"><span class="dot"></span> Live Match Data • Predicciones • Estadísticas</div>
+        <h1>Análisis en vivo de fútbol, básquet y tenis.</h1>
+        <p>
+          Contenido informativo y estadístico. En cada directo explico el porqué de cada predicción con datos claros.
+        </p>
+
+        <div class="ctaRow">
+          <!-- Cambia este link por tu TikTok o Kick -->
+          <a class="btn btnPrimary" href="#" target="_blank" rel="noopener">Ver directo / Perfil</a>
+          <a class="btn" href="#analisis">Cómo analizo</a>
+        </div>
+
+        <div class="grid" id="analisis">
+          <div class="card">
+            <h3>📊 Datos rápidos</h3>
+            <div class="small">Marcador, tiros, posesión, rachas, eficiencia, lesiones, ritmo de juego.</div>
+            <div class="tag">En pantalla durante el live</div>
+          </div>
+          <div class="card">
+            <h3>🧠 Predicciones con lógica</h3>
+            <div class="small">Explico el contexto: forma, matchups, calendario, fatiga, estilos.</div>
+            <div class="tag">Sin promesas / sin “garantías”</div>
+          </div>
+          <div class="card">
+            <h3>⚽ Fútbol</h3>
+            <div class="small">Corners, tiros a puerta, xG (si está disponible), ritmo, cambios tácticos.</div>
+            <div class="tag">Live + Previa</div>
+          </div>
+          <div class="card">
+            <h3>🏀 Básquet</h3>
+            <div class="small">Pace, eficiencia ofensiva/defensiva, rotaciones, faltas, rebotes.</div>
+            <div class="tag">NBA / ligas</div>
+          </div>
+        </div>
+      </section>
+
+      <h2 class="sectionTitle" id="horarios">🗓️ Horarios (editable)</h2>
+      <div class="list">
+        <div class="row">
+          <div><strong>Noches</strong> (Lun–Dom)</div>
+          <div class="badge">En vivo</div>
+        </div>
+        <div class="row">
+          <div><strong>Fines de semana</strong> (tarde/noche)</div>
+          <div class="badge">Especial</div>
+        </div>
+      </div>
+
+      <h2 class="sectionTitle" id="contacto">📩 Contacto</h2>
+      <div class="list">
+        <div class="row">
+          <div>
+            <strong>DM en redes</strong>
+            <div class="small">Respondo preguntas y sugerencias de partidos.</div>
+          </div>
+          <a class="btn" href="#" target="_blank" rel="noopener">Ir a mi perfil</a>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div><strong>Nota:</strong> Esta web es informativa/estadística. No ofrece garantías ni promesas de resultados.</div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
